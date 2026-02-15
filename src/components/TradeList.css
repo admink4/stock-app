@@ -1,0 +1,160 @@
+.table-container {
+    overflow-x: auto;
+    padding: 0;
+    /* Remove padding for flush table */
+}
+
+.trade-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+.trade-table th {
+    text-align: left;
+    padding: 1rem 1.5rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.trade-table td {
+    padding: 1rem 1.5rem;
+    color: var(--text-main);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+    vertical-align: middle;
+}
+
+.trade-row {
+    cursor: pointer;
+}
+
+.trade-row:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.trade-row:last-child td {
+    border-bottom: none;
+}
+
+.symbol-text {
+    font-weight: 700;
+    color: white;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid var(--glass-border);
+}
+
+.text-secondary {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.text-green {
+    color: var(--secondary);
+}
+
+.text-red {
+    color: var(--danger);
+}
+
+.expand-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 4px;
+    font-size: 0.8rem;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.expand-btn:hover {
+    color: var(--text-main);
+}
+
+.child-row td {
+    background: rgba(0, 0, 0, 0.3);
+    /* Darker background for nested rows */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.9rem;
+}
+
+.child-indicator {
+    color: var(--text-muted);
+    margin-right: 8px;
+    font-size: 1.1rem;
+    display: inline-block;
+    transform: translateY(2px);
+}
+
+.pnl-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.bg-green {
+    background: rgba(35, 134, 54, 0.15);
+}
+
+.bg-red {
+    background: rgba(218, 54, 51, 0.15);
+}
+
+.price-input-wrapper {
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid transparent;
+    border-radius: 4px;
+    width: 100px;
+    padding: 4px 8px;
+    transition: border-color 0.2s;
+}
+
+.price-input-wrapper:focus-within {
+    border-color: var(--primary);
+}
+
+.currency-symbol {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-right: 4px;
+}
+
+.inline-price-input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    font-weight: 500;
+    padding: 0;
+    font-size: 0.95rem;
+}
+
+.inline-price-input:focus {
+    outline: none;
+}
+
+.delete-btn {
+    background: transparent;
+    color: var(--text-muted);
+    padding: 6px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.delete-btn:hover {
+    background: rgba(218, 54, 51, 0.15);
+    color: var(--danger);
+}
