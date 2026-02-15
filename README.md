@@ -31,3 +31,4 @@ A premium stock tracking application built with React + Vite.
 -   **React**: UI Library
 -   **Vite**: Build tool
 -   **CSS Modules/Variables**: Styling (No external CSS frameworks used as per request)
+"# stock-app" 
